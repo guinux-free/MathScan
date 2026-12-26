@@ -26,9 +26,12 @@ directement sous les questions, sans avoir à recopier l'énoncé.
   commente pas.
 - **Les tests d'automatismes sans leur tableau** : une case à cocher met les exercices l'un sous l'autre, séparés par un
   trait, au lieu d'un tableau dont il faudrait remplir les cases.
+- **L'écriture à la main, si on veut** : une case à cocher recopie aussi ce que le professeur a ajouté à la main sur la
+  feuille. Elle est pour une feuille vierge : des réponses déjà écrites seraient recopiées aussi.
 - **Un simple scanner aussi** : l'onglet « Scan en PDF » enregistre les feuilles en couleurs dans un PDF, sans Internet,
   sans clé et sans passer par MathPlume.
-- **Rien de caché** : ce que Claude a mal lu est surligné en jaune, pour être comparé à la feuille.
+- **Rien de caché** : quand Claude n'est pas sûr de sa lecture, MathPlume montre le passage en jaune fluo et dit pourquoi
+  (« 3 ou 5 ? »), pour le comparer à la feuille.
 - **Ouvrir en images** : à tout moment, et même sans Internet, MathPlume peut s'ouvrir sur les images des pages,
   pour travailler à partir d'elles.
 
@@ -46,7 +49,7 @@ directement sous les questions, sans avoir à recopier l'énoncé.
 
 ## Ce qu'il faut savoir avant
 
-- **MathPlume** 0.1.58 ou plus récent doit être installé : c'est lui qui ouvre le sujet.
+- **MathPlume** 0.1.59 ou plus récent doit être installé : c'est lui qui ouvre le sujet.
 - **Internet est nécessaire.** Contrairement à MathPlume, MathScan se connecte à Internet, mais seulement à l'API
   Claude d'Anthropic, pour faire lire les pages. Il n'y a ni compte MathScan, ni publicité, ni statistiques.
 - **Il faut une clé API Claude personnelle, payante.** On la crée dans la [Console Claude](https://platform.claude.com/),
@@ -62,12 +65,12 @@ directement sous les questions, sans avoir à recopier l'énoncé.
 
 Avant d'utiliser MathScan pour un contrôle, **demandez l'accord du professeur** et de l'établissement. **Relisez
 toujours le document en le comparant à la feuille** : une lecture automatique peut se tromper, même là où rien n'est
-surligné. Aux examens où l'ordinateur doit rester hors connexion, comme le brevet, MathScan ne peut pas servir ;
+marqué. Aux examens où l'ordinateur doit rester hors connexion, comme le brevet, MathScan ne peut pas servir ;
 MathPlume, lui, fonctionne sans Internet.
 
 ## Installer
 
-1. Installez d'abord [MathPlume](https://github.com/guinux-free/MathPlume), 0.1.58 ou plus récent.
+1. Installez d'abord [MathPlume](https://github.com/guinux-free/MathPlume), 0.1.59 ou plus récent.
 2. Pour scanner : installez le pilote Windows du scanner, depuis le site de Brother, et branchez le scanner en USB.
 3. Téléchargez le fichier `MathScan-…-Setup.exe` de la dernière version, dans la page [Releases](../../releases)
    (à droite sur GitHub), et lancez-le. L'installation se fait dans le compte de l'utilisateur, sans droits
