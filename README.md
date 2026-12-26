@@ -24,6 +24,10 @@ directement sous les questions, sans avoir à recopier l'énoncé.
   général en moins de 30 secondes.
 - **Une copie fidèle, rien de plus** : MathScan recopie le sujet ; il ne le résout pas, ne le corrige pas et ne le
   commente pas.
+- **Les tests d'automatismes sans leur tableau** : une case à cocher met les exercices l'un sous l'autre, séparés par un
+  trait, au lieu d'un tableau dont il faudrait remplir les cases.
+- **Un simple scanner aussi** : l'onglet « Scan en PDF » enregistre les feuilles en couleurs dans un PDF, sans Internet,
+  sans clé et sans passer par MathPlume.
 - **Rien de caché** : ce que Claude a mal lu est surligné en jaune, pour être comparé à la feuille.
 - **Ouvrir en images** : à tout moment, et même sans Internet, MathPlume peut s'ouvrir sur les images des pages,
   pour travailler à partir d'elles.
@@ -42,7 +46,7 @@ directement sous les questions, sans avoir à recopier l'énoncé.
 
 ## Ce qu'il faut savoir avant
 
-- **MathPlume** 0.1.40 ou plus récent doit être installé : c'est lui qui ouvre le sujet.
+- **MathPlume** 0.1.58 ou plus récent doit être installé : c'est lui qui ouvre le sujet.
 - **Internet est nécessaire.** Contrairement à MathPlume, MathScan se connecte à Internet, mais seulement à l'API
   Claude d'Anthropic, pour faire lire les pages. Il n'y a ni compte MathScan, ni publicité, ni statistiques.
 - **Il faut une clé API Claude personnelle, payante.** On la crée dans la [Console Claude](https://platform.claude.com/),
@@ -63,7 +67,7 @@ MathPlume, lui, fonctionne sans Internet.
 
 ## Installer
 
-1. Installez d'abord [MathPlume](https://github.com/guinux-free/MathPlume), 0.1.40 ou plus récent.
+1. Installez d'abord [MathPlume](https://github.com/guinux-free/MathPlume), 0.1.58 ou plus récent.
 2. Pour scanner : installez le pilote Windows du scanner, depuis le site de Brother, et branchez le scanner en USB.
 3. Téléchargez le fichier `MathScan-…-Setup.exe` de la dernière version, dans la page [Releases](../../releases)
    (à droite sur GitHub), et lancez-le. L'installation se fait dans le compte de l'utilisateur, sans droits
